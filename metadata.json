@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aseel Investment Platform",
+  "description": "Logistics \u0026 Land Transportation Investment Platform for cargo freight trucks and inter-province passenger vehicles with 5-month lockup policy, USDT P2P deposit system, and KYC verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
